@@ -9,6 +9,8 @@
     <link rel="stylesheet" href="style.css">
     <!-- 引入 EmailJS SDK -->
     <script src="https://cloudflare.com"></script>
+    <!-- 在 </head> 之前加入這行 -->
+    <script src="https://google.com" async defer></script>
 </head>
 
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
@@ -21,12 +23,17 @@
                 <svg xmlns="http://w3.org" viewBox="0 0 1200 150" style="height: 42px; width: auto; fill: none;">
                     <!-- 1. WLP 經典紅圈標誌 (垂直完美置中) -->
                     <ellipse cx="125" cy="75" rx="95" ry="60" stroke="#ef4444" stroke-width="9" />
-                    <text x="60" y="93" fill="#ef4444" font-size="52" font-family="'Arial Black', Gadget, Arial, sans-serif" font-weight="900" font-style="italic" letter-spacing="-1">WLP</text>
+                    <text x="60" y="93" fill="#ef4444" font-size="52"
+                        font-family="'Arial Black', Gadget, Arial, sans-serif" font-weight="900" font-style="italic"
+                        letter-spacing="-1">WLP</text>
                     <circle cx="230" cy="115" r="10" stroke="#ef4444" stroke-width="2.5" />
-                    <text x="226" y="121" fill="#ef4444" font-size="14" font-family="Arial, sans-serif" font-weight="bold">R</text>
-                    
+                    <text x="226" y="121" fill="#ef4444" font-size="14" font-family="Arial, sans-serif"
+                        font-weight="bold">R</text>
+
                     <!-- 2. 中文官方全銜修正：強加 font-weight="900" 與 style，並微調 y 軸至 96 達成絕對水平置中 -->
-                    <text x="275" y="96" fill="#ef4444" font-size="72" font-family="'Microsoft JhengHei', 'Heiti TC', 'PingFang TC', sans-serif" font-weight="900" style="font-weight: 900;" letter-spacing="4">維良企業股份有限公司</text>
+                    <text x="275" y="96" fill="#ef4444" font-size="72"
+                        font-family="'Microsoft JhengHei', 'Heiti TC', 'PingFang TC', sans-serif" font-weight="900"
+                        style="font-weight: 900;" letter-spacing="4">維良企業股份有限公司</text>
                 </svg>
             </div>
 
@@ -153,7 +160,7 @@
                     <textarea id="message" rows="4" required placeholder="請描述您的機械型號、所需配件類別或預計採購數量..."></textarea>
                     <div class="char-count-wrapper"><span id="charCount">0</span>/500 字</div>
                 </div>
-                
+
                 <!-- 加上我不是機器人勾選框 -->
                 <div class="form-group" style="display: flex; justify-content: center; margin: 1.5rem 0;">
                     <div class="g-recaptcha" data-sitekey="6LdR3G8tAAAAAKB7zBaSPdhj4zs4kDfb275O6NY9"></div>
