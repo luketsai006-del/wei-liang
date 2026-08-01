@@ -1,0 +1,25 @@
+/* 設定微軟正黑體與質感字型，避免呈現新細明體 */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Microsoft JhengHei", sans-serif;
+}
+
+/* 鎖定彈出視窗開啟時的背景滾動 */
+body.overflow-hidden {
+    overflow: hidden;
+}
+
+/* 圖片切換按鈕的動態邊框效果 */
+.t-btn {
+    transition: all 0.2s ease-in-out;
+}
+
+.t-btn.active-thumb {
+    border-color: #2563eb !important;
+    transform: scale(1.05);
+}
+
+/* 優化導覽列模糊效果 */
+.backdrop-blur {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}

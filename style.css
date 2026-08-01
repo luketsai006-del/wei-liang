@@ -1,0 +1,887 @@
+/* ==========================================================================
+   維良企業股份有限公司 - 形象官網專用 100% 完整工業風樣式表
+   ========================================================================== */
+
+/* 1. 全域基礎重設 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Microsoft JhengHei", sans-serif;
+    color: #1e293b;
+    background-color: #f8fafc;
+}
+
+body {
+    padding-top: 64px;
+    /* 留出頂部固定導覽列空間 */
+}
+
+body.overflow-hidden {
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.2s ease;
+}
+
+/* 2. 排版公用容器 */
+.max-w-7xl {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.max-w-3xl {
+    max-width: 768px;
+    margin: 0 auto;
+}
+
+/* 3. 頂部導覽列樣式 */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 64px;
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    z-index: 50;
+    border-bottom: 2px solid #1e3a8a;
+    /* 維良工業藍底線 */
+}
+
+nav .max-w-7xl {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.35rem;
+    font-weight: 900;
+    color: #0f172a;
+    cursor: pointer;
+}
+
+/* ⚙️ 齒輪標誌自動旋轉動畫效果 */
+.logo-area span {
+    display: inline-block;
+    animation: gear-spin 8s linear infinite;
+}
+
+.logo-text small {
+    font-size: 0.75rem;
+    color: #64748b;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+}
+
+.nav-links a {
+    margin-left: 2rem;
+    font-weight: 600;
+    color: #334155;
+    padding: 0.5rem 0;
+}
+
+.nav-links a:hover {
+    color: #1e3a8a;
+    border-bottom: 2px solid #1e3a8a;
+}
+
+.menu-burger-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.75rem;
+    color: #334155;
+    cursor: pointer;
+}
+
+/* 手機端下拉選單 */
+#mobileMenu {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    font-weight: 600;
+}
+
+#mobileMenu.hidden {
+    display: none;
+}
+
+/* 4. 首頁 Hero 工業展大氣區塊 */
+header {
+    background-color: #0f172a;
+    /* 深邃機械黑 */
+    background-image: radial-gradient(circle at 80% 20%, rgba(30, 58, 138, 0.25), transparent);
+    color: white;
+    padding: 6rem 0;
+    position: relative;
+}
+
+header h1 {
+    font-size: 2.75rem;
+    font-weight: 900;
+    line-height: 1.25;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+}
+
+header h1 span {
+    color: #3b82f6;
+    /* 科技藍亮點 */
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 1.15rem;
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+
+    max-w-xl {
+        max-width: 600px;
+    }
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #1e3a8a;
+    color: white;
+    padding: 0.85rem 2rem;
+    border-radius: 0.5rem;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.3);
+}
+
+.hero-btn:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+/* 5. 關於我們區塊 */
+#about {
+    padding: 6rem 0;
+    background-color: white;
+}
+
+#about .grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.section-tag {
+    color: #1e3a8a;
+    font-weight: 800;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+#about h2 {
+    font-size: 2.25rem;
+    font-weight: 900;
+    color: #0f172a;
+    line-height: 1.3;
+    margin-bottom: 1.5rem;
+}
+
+#about p {
+    color: #475569;
+    line-height: 1.75;
+    font-size: 1rem;
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+.about-card {
+    background-color: #f8fafc;
+    padding: 1.75rem;
+    border-radius: 0.75rem;
+    border-left: 4px solid #1e3a8a;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.about-card .icon-box {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.about-card h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+}
+
+.about-card p {
+    font-size: 0.85rem;
+    color: #64748b !important;
+    line-height: 1.5;
+}
+
+/* ==========================================================================
+   產品中心、商品卡片與分頁器 - 最終版大氣舒適工業風樣式 (3欄完美適配)
+   ========================================================================== */
+
+   #products {
+    padding: 6rem 0;
+    background-color: #f8fafc; /* 清爽工業灰白底色 */
+}
+
+/* 分類按鈕列置中與質感優化 */
+.products-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 3.5rem;
+    text-align: center;
+}
+
+#categoryContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    background-color: #f1f5f9;
+    padding: 0.5rem;
+    border-radius: 0.75rem;
+    border: 1px solid #e2e8f0;
+}
+
+.cat-filter-btn {
+    background-color: transparent;
+    color: #475569;
+    padding: 0.6rem 1.5rem; /* 拉寬內距，按鈕更有呼吸感 */
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border: none;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.cat-filter-btn:hover {
+    background-color: #ffffff;
+    color: #1e3a8a;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* 當前被選中（啟動）的分類按鈕高質感樣式 */
+#categoryContainer button.bg-blue-600 {
+    background-color: #1e3a8a !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.2) !important;
+}
+
+/* 產品網格 - 強制桌面端為黃金比例的 3 欄式排版 */
+#productGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) !important; /* 絕對限制一排 3 個卡片 */
+    gap: 2.5rem; /* 加大卡片間距走道，版面不再擁擠 */
+    align-items: stretch; /* 強迫所有卡片等高 */
+}
+
+/* 商品卡片主體 */
+.prod-card {
+    background-color: #ffffff;
+    border-radius: 1rem;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s;
+    box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.02);
+    height: 100%; /* 高度完美對齊 */
+}
+
+.prod-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.08);
+    border-color: #cbd5e1;
+}
+
+/* 強制產品圖片外框高度完全一致，並適度拉高至 220px 視覺更大器 */
+.prod-card > div:first-child > div:first-child {
+    height: 220px !important;       
+    background-color: #ffffff !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    padding: 1.25rem !important;
+}
+
+/* 強制產品照片等比例縮放，絕不變形或爆開 */
+.prod-card img {
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important; /* 確保長型或寬型機械圖完美置中 */
+    transition: transform 0.3s ease;
+}
+
+.prod-card:hover img {
+    transform: scale(1.05); /* 懸停時輕微放大動畫 */
+}
+
+/* 商品文字內容區 - 拉大白邊增強大廠沉穩質感 */
+.prod-body, .p-5 {
+    padding: 1.75rem !important; 
+}
+
+.prod-card h3 {
+    font-size: 1.25rem !important; /* 稍微放大標題 */
+    font-weight: 800;
+    color: #0f172a;
+    margin-top: 0.5rem;
+    margin-bottom: 0.85rem;
+    line-height: 1.4;
+}
+
+.prod-card p {
+    font-size: 0.9rem !important; /* 內文舒適放大 */
+    color: #475569;
+    line-height: 1.65 !important; /* 加大行距防緊湊 */
+    display: -webkit-box;
+    -webkit-line-clamp: 3; /* 超過 3 行自動裁切隱藏，維持視覺乾淨 */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* 卡片底部詢價欄 */
+.prod-card .px-5.pb-4 {
+    padding: 1.25rem 1.75rem 1.75rem 1.75rem !important;
+    border-top: 1px solid #f8fafc;
+    background-color: #fafafa;
+}
+
+/* 分頁器絕對水平置中與美化 */
+#paginationContainer {
+    display: flex !important;
+    justify-content: center !important; /* 絕對中央置中 */
+    align-items: center !important;
+    gap: 0.5rem;
+    margin-top: 4.5rem;
+    width: 100% !important;
+}
+
+.page-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 0.75rem;
+    background-color: #ffffff;
+    color: #475569;
+    font-weight: 700;
+    font-size: 0.95rem;
+    border: 1px solid #e2e8f0;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-btn:hover {
+    border-color: #1e3a8a;
+    color: #1e3a8a;
+    background-color: #f8fafc;
+}
+
+/* 當前頁數啟動狀態 */
+#paginationContainer button.bg-blue-600 {
+    background-color: #1e3a8a !important;
+    color: #ffffff !important;
+    border-color: #1e3a8a !important;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.25);
+}
+
+/* 手機端 RWD 自動適應機制 */
+@media (max-width: 992px) {
+    #productGrid {
+        grid-template-columns: repeat(2, 1fr) !important; /* 平板顯示 2 欄 */
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    #productGrid {
+        grid-template-columns: 1fr !important; /* 手機端垂直單欄排列 */
+        gap: 1.5rem;
+    }
+}
+
+
+/* ==========================================================================
+   彈出視窗 (Modal) 終極視覺修復樣式
+   ========================================================================== */
+
+/* 全螢幕半透明遮罩背景 */
+#productModal {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(15, 23, 42, 0.75); /* 深色透明背景 */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    z-index: 100;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+/* 確保彈窗被隱藏時徹底消失 */
+#productModal.hidden {
+    display: none !important;
+}
+
+/* 白色主體視窗容器 - 解決深色字體看不見的問題 */
+.modal-content-wrapper {
+    background-color: #ffffff !important; /* 絕對純白背景 */
+    color: #1e293b !important;           /* 鋼鐵深灰文字 */
+    border-radius: 1rem;
+    max-width: 850px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: relative;
+    padding: 2.5rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+    border-top: 6px solid #1e3a8a;       /* 維良企業藍識別色 */
+}
+
+/* 關閉按鈕樣式與定位 */
+#closeModalBtn {
+    position: absolute;
+    top: 0.75rem;
+    right: 1.25rem;
+    background: none;
+    border: none;
+    color: #94a3b8;
+    font-size: 2.5rem;
+    font-weight: 300;
+    cursor: pointer;
+    transition: color 0.2s;
+    line-height: 1;
+}
+
+#closeModalBtn:hover {
+    color: #ef4444; /* 懸停時變紅色 */
+}
+
+/* 左右雙欄網格佈局 */
+.modal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 2.5rem;
+    margin-top: 0.5rem;
+    align-items: start;
+}
+
+/* 左側圖片顯示框 - 修正圖片爆開與變形 */
+#mainModalImage {
+    height: 250px;
+    background-color: #f8fafc;
+    border-radius: 0.75rem;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+}
+
+/* 限制內部實體產品大圖的自適應尺寸 */
+#mainModalImage img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* 確保比例完美、不被拉伸變形 */
+    padding: 1rem;
+}
+
+/* 下方畫廊縮圖網格 */
+#thumbGallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+/* 縮圖按鈕與圖片自適應 */
+.t-btn {
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0;
+    border-radius: 0.5rem;
+    height: 60px;
+    overflow: hidden;
+    padding: 2px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.t-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 當前點選中縮圖的藍色邊框 */
+.t-btn.active-thumb {
+    border-color: #1e3a8a !important;
+    background-color: #eff6ff;
+    transform: scale(1.02);
+}
+
+/* 右側詳細資訊與內文顏色修正 */
+#modalDetails {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+#modalDetails h3 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #0f172a; /* 確保標題為深色 */
+    line-height: 1.3;
+}
+
+#modalDetails .modal-price {
+    color: #b91c1c;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+#modalDetails p {
+    font-size: 0.9rem;
+    color: #475569; /* 中灰色簡介 */
+    line-height: 1.65;
+}
+
+/* 規格技術清單優化 */
+#modalDetails ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+#modalDetails li {
+    font-size: 0.9rem;
+    color: #334155; /* 深灰藍規格文字 */
+    display: flex;
+    align-items: center;
+}
+
+/* 詢價單發送按鈕形象化 */
+#modalDetails .modal-consult-btn, 
+#modalConsultBtn {
+    display: block;
+    text-align: center;
+    background-color: #1e3a8a;
+    color: #ffffff !important;
+    font-weight: 700;
+    padding: 0.85rem;
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(30, 58, 138, 0.2);
+    transition: background-color 0.2s;
+}
+
+#modalConsultBtn:hover {
+    background-color: #1d4ed8;
+}
+
+/* 行動端 RWD 彈窗防崩壞機制 */
+@media (max-width: 768px) {
+    .modal-content-wrapper {
+        padding: 1.5rem;
+        max-height: 90vh;
+    }
+    .modal-grid {
+        grid-template-columns: 1fr; /* 手機端自動變為單欄垂直排列 */
+        gap: 1.5rem;
+    }
+    #mainModalImage {
+        height: 180px;
+    }
+}
+
+/* 8. 專案諮詢表單區塊 */
+#contact {
+    padding: 6rem 0;
+    background-color: white;
+}
+
+#contact .text-center {
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+#contact h2 {
+    font-size: 2.25rem;
+    font-weight: 900;
+    margin: 0.5rem 0;
+    color: #0f172a;
+}
+
+#contact p {
+    color: #64748b;
+    font-size: 1rem;
+}
+
+form {
+    background-color: #f8fafc;
+    padding: 3rem;
+    border-radius: 1rem;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.01);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.5rem;
+}
+
+label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #334155;
+    letter-spacing: 0.02em;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.5rem;
+    background-color: white;
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+    transition: all 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1e3a8a;
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+}
+
+#submitBtn {
+    width: 100%;
+    background-color: #1e3a8a;
+    color: white;
+    font-weight: 700;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.95rem;
+    border: none;
+    transition: background-color 0.2s;
+    cursor: pointer;
+}
+
+#submitBtn:hover {
+    background-color: #1d4ed8;
+}
+
+#submitBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.char-count-wrapper {
+    text-align: right;
+    font-size: 0.75rem;
+    color: #94a3b8;
+    margin-top: 0.35rem;
+}
+
+/* 9. 頁尾大廠資訊 */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    padding: 3rem 0;
+    border-top: 4px solid #1e3a8a;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer-brand {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: white;
+}
+
+.footer-contact-info p {
+    font-size: 0.85rem;
+    line-height: 1.7;
+    text-align: right;
+}
+
+.footer-contact-info strong {
+    color: #cbd5e1;
+}
+
+.footer-copyright {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid #1e293b;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    font-size: 0.75rem;
+    color: #475569;
+}
+
+/* ==========================================================================10. 響應式排版防崩壞機制 (RWD Media Queries)========================================================================== */
+@media (max-width: 992px) {
+    #productGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding-top: 56px;
+    }
+
+    nav {
+        height: 56px;
+    }
+
+    #mobileMenu {
+        top: 56px;
+    }
+
+    .menu-burger-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    #about .grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .about-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .products-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.25rem;
+    }
+
+    #productGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    #mainModalImage {
+        height: 160px;
+    }
+
+    form {
+        padding: 1.75rem;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .footer-grid {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-contact-info p {
+        text-align: center;
+    }
+}
+
+/* 11. 動態關鍵影格定義 */
+@keyframes gear-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-pulse {
+    animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: .5;
+    }
+}
