@@ -5,9 +5,9 @@
 
 // ==================== 1. 設定與金鑰配置 ====================
 const EMAILJS_CONFIG = {
-    PUBLIC_KEY: "YOUR_PUBLIC_KEY",  // ⚠️ 請替換為您的 EmailJS 公鑰
-    SERVICE_ID: "YOUR_SERVICE_ID",  // ⚠️ 請替換為您的 Service ID
-    TEMPLATE_ID: "YOUR_TEMPLATE_ID" // ⚠️ 請替換為您的 Template ID
+    PUBLIC_KEY: "lFYIC4BkAnYxsKJZY",  // ⚠️ 請替換為您的 EmailJS 公鑰
+    SERVICE_ID: "service_5bdfu8p",  // ⚠️ 請替換為您的 Service ID
+    TEMPLATE_ID: "template_yqqgu5r" // ⚠️ 請替換為您的 Template ID
 };
 
 if (typeof emailjs !== 'undefined') {
@@ -369,6 +369,14 @@ function toggleMenu() {
 // ==================== 6. EmailJS 郵件發送 ====================
 function sendMail(e) {
     e.preventDefault();
+
+    // // 檢查使用者是否有勾選「我不是機器人」
+    const recaptchaResponse = grecaptcha.getResponse();
+    if (!recaptchaResponse) {
+        alert("請先勾選『我不是機器人』驗證框。");
+        return;
+    }
+
     const btn = document.getElementById('submitBtn');
     
     // 1. 開啟防刷安全鎖，將按鈕禁用並變更文字，防止使用者重複點擊耗盡您的發信額度
