@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://zenloon.com.tw/sitemap.xml

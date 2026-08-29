@@ -14,7 +14,42 @@
       "內建低油位自動感應告警",
       "多段式時間與吐出量微調",
       "透明強化一體成型耐震油箱"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "間歇自動注油機 (標準型)",
+        "desc": "維良精密電動給油組體。內建高精度定時器，能定量、定時分配潤滑油至機床各滑道與軸承，是自動化加工設備不可或缺的潤滑核心。",
+        "price": "出口商專案報價",
+        "specs": [
+          "通過歐盟 CE 安全認證 ",
+          "內建低油位自動感應告警",
+          "多段式時間與吐出量微調",
+          "透明強化一體成型耐震油箱"
+        ]
+      },
+      "zh-CN": {
+        "title": "间歇自动注油机（标准型）",
+        "desc": "维良精密电动给油组件。内建高精度定时器，可定量、定时分配润滑油至机床各滑道与轴承，是自动化加工设备不可或缺的润滑核心。",
+        "price": "出口商专案报价",
+        "specs": [
+          "通过欧盟 CE 安全认证",
+          "内置低油位自动感应警报",
+          "多段式时间与吐出量微调",
+          "透明强化一体成型耐震油箱"
+        ]
+      },
+      "en": {
+        "title": "Intermittent Automatic Lubricator (Standard Model)",
+        "desc": "ZEN LOON precision electric lubrication module. Equipped with a high-precision timer, it delivers precise, scheduled lubricant to each slideway and bearing on the machine tool, serving as the essential lubrication core of automated production equipment.",
+        "price": "Project quotation",
+        "specs": [
+          "CE safety certification approved",
+          "Built-in low-level oil alarm",
+          "Multi-stage timing and output adjustment",
+          "Transparent reinforced one-piece shock-resistant tank"
+        ]
+      }
+    }
   },
   {
     "id": "p2",
@@ -31,7 +66,42 @@
       "正反轉皆維持單向不變出油",
       "超高長效雙重防漏型軸承",
       "完美適應高黏度循環用油"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "單向運轉給油泵浦",
+        "desc": "工業級高性能高壓給油泵。不論驅動軸正轉或反轉，其吸油與出油方向皆能維持單向穩定不變，專為連續長時間運轉之重型機械油路設計。",
+        "price": "批發採購諮詢",
+        "specs": [
+          "工業級精密淬火正位齒輪",
+          "正反轉皆維持單向不變出油",
+          "超高長效雙重防漏型軸承",
+          "完美適應高黏度循環用油"
+        ]
+      },
+      "zh-CN": {
+        "title": "单向运转给油泵浦",
+        "desc": "工业级高性能高压给油泵。无论驱动轴正转或反转，其吸油与出油方向都能维持单向稳定不变，专为连续长时间运转的重型机械油路设计。",
+        "price": "批发采购咨询",
+        "specs": [
+          "工业级精密淬火正位齿轮",
+          "正反转皆保持单向不变出油",
+          "超高长效双重防漏型轴承",
+          "完美适应高黏度循环用油"
+        ]
+      },
+      "en": {
+        "title": "One-way Lubrication Pump",
+        "desc": "Industrial-grade high-performance high-pressure oil pump. Whether the drive shaft rotates forward or reverse, the suction and discharge direction remains stable and one-way, specifically designed for heavy-duty machinery oil circuits with continuous long-term operation.",
+        "price": "Wholesale inquiry",
+        "specs": [
+          "Industrial-grade precision hardened helical gear",
+          "Maintains one-way flow in both directions",
+          "Long-life dual-seal bearing design",
+          "Optimized for high-viscosity circulating oils"
+        ]
+      }
+    }
   },
   {
     "id": "p3",
@@ -48,7 +118,42 @@
       "全金屬高硬度耐磨核心",
       "免電力綠色節能結構",
       "緊湊型空間直接嵌入安裝"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "擺動給油泵浦",
+        "desc": "機械傳動軸專用高壓機械泵。利用往復擺動機構進行強制給油，適合安裝於運轉速度變化大、間歇性傳動的重型工具機導軌中。",
+        "price": "歡迎來電洽詢",
+        "specs": [
+          "強制擺動柱塞高壓擠油",
+          "全金屬高硬度耐磨核心",
+          "免電力綠色節能結構",
+          "緊湊型空間直接嵌入安裝"
+        ]
+      },
+      "zh-CN": {
+        "title": "摆动给油泵浦",
+        "desc": "机械传动轴专用高压机械泵。利用往复摆动机构进行强制给油，适合安装于运转速度变化大、间歇性传动的重型机床导轨中。",
+        "price": "欢迎来电咨询",
+        "specs": [
+          "强制摆动柱塞高压挤油",
+          "全金属高硬度耐磨核心",
+          "免电力绿色节能结构",
+          "紧凑型空间直接嵌入安装"
+        ]
+      },
+      "en": {
+        "title": "Oscillating Lubrication Pump",
+        "desc": "High-pressure mechanical pump for machine drive shafts. Using a reciprocating oscillating mechanism for forced lubrication, it is ideal for heavy-duty machine tool guide rails with large speed fluctuations and intermittent drive conditions.",
+        "price": "Call for details",
+        "specs": [
+          "Forced oscillating plunger high-pressure pumping",
+          "Full-metal high-hardness wear-resistant core",
+          "Power-free green energy-saving design",
+          "Compact form for direct installation"
+        ]
+      }
+    }
   },
   {
     "id": "p4",
@@ -65,7 +170,42 @@
       "抗剪切精密機械推進活塞",
       "極耐惡劣油質長效壽命",
       "完美適應極重工業機械環境"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "重油擺動給油泵浦",
+        "desc": "專為極高黏度重潤滑油、齒輪油設計的擺動給油泵。加大的閥門與柱塞油道設計，確保重稠油質在低溫下依然能順暢不阻塞地推進。",
+        "price": "歡迎來電洽詢",
+        "specs": [
+          "專用加大高黏度油流道",
+          "抗剪切精密機械推進活塞",
+          "極耐惡劣油質長效壽命",
+          "完美適應極重工業機械環境"
+        ]
+      },
+      "zh-CN": {
+        "title": "重油摆动给油泵浦",
+        "desc": "专为极高粘度重润滑油、齿轮油设计的摆动给油泵。加大的阀门与柱塞油道设计，确保重稠油质在低温下依然能顺畅不堵塞地推进。",
+        "price": "欢迎来电咨询",
+        "specs": [
+          "专用加大高粘度油流道",
+          "抗剪切精密机械推进活塞",
+          "极耐恶劣油质长效寿命",
+          "完美适应极重工业机械环境"
+        ]
+      },
+      "en": {
+        "title": "Heavy-Oil Oscillating Pump",
+        "desc": "Oscillating pump designed for ultra-high-viscosity heavy lubricants and gear oils. With enlarged valve and plunger flow paths, it ensures thick oils continue to move smoothly and without blockage even in low-temperature conditions.",
+        "price": "Call for details",
+        "specs": [
+          "Dedicated enlarged flow path for high-viscosity oil",
+          "Shear-resistant precision mechanical piston",
+          "Long service life under harsh oil conditions",
+          "Excellent adaptability to extreme industrial environments"
+        ]
+      }
+    }
   },
   {
     "id": "p5",
@@ -82,7 +222,42 @@
       "內置磁性金屬微粒吸附芯",
       "高耐壓不變形密封外殼",
       "透明視窗便於檢視髒污度"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "自動油過濾器",
+        "desc": "機械循環油路的清道夫。高密度多層次不鏽鋼金屬網能 100% 攔截油路中的細微金屬碎屑、鐵粉與工業雜質，延長機台內部幫浦壽命。",
+        "price": "現貨庫存供應",
+        "specs": [
+          "高強度可拆洗式不鏽鋼網",
+          "內置磁性金屬微粒吸附芯",
+          "高耐壓不變形密封外殼",
+          "透明視窗便於檢視髒污度"
+        ]
+      },
+      "zh-CN": {
+        "title": "自动油过滤器",
+        "desc": "机械循环油路的清道夫。高密度多层次不锈钢金属网能 100% 拦截油路中的细微金属碎屑、铁粉与工业杂质，延长机台内部泵浦寿命。",
+        "price": "现货库存供应",
+        "specs": [
+          "高强度可拆洗式不锈钢网",
+          "内置磁性金属微粒吸附芯",
+          "高耐压不变形密封外壳",
+          "透明视窗便于查看污垢度"
+        ]
+      },
+      "en": {
+        "title": "Automatic Oil Filter",
+        "desc": "The mechanical circulation oil line's cleaning system. A multi-layer high-density stainless steel mesh captures 100% of tiny metal shavings, iron dust, and industrial contaminants, extending the life of the machine's internal pump.",
+        "price": "In-stock supply",
+        "specs": [
+          "High-strength removable stainless steel mesh",
+          "Built-in magnetic metal-particle adsorption core",
+          "High-pressure resistant sealing shell",
+          "Transparent window for visual contamination check"
+        ]
+      }
+    }
   },
   {
     "id": "p6",
@@ -99,7 +274,42 @@
       "抗切削液腐蝕輕量化葉輪",
       "內建大流量防堵塞吸入網",
       "完美適應各類型車床铣床"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "沉水冷卻泵浦",
+        "desc": "工具機切削液與冷卻液專用沉水泵。具備高流量、大揚程的冷卻循環能力，能迅速帶走切削加工時產生的極高溫，維持加工精密工件不變形。",
+        "price": "依規格量大優惠",
+        "specs": [
+          "完全沉水式高效散熱電機",
+          "抗切削液腐蝕輕量化葉輪",
+          "內建大流量防堵塞吸入網",
+          "完美適應各類型車床铣床"
+        ]
+      },
+      "zh-CN": {
+        "title": "沉水冷却泵浦",
+        "desc": "机床切削液与冷却液专用沉水泵。具备高流量、大扬程的冷却循环能力，能迅速带走切削加工时产生的极高温，维持加工精密工件不变形。",
+        "price": "依规格量大优惠",
+        "specs": [
+          "完全沉水式高效散热电机",
+          "抗切削液腐蚀轻量化叶轮",
+          "内建大流量防堵塞吸入网",
+          "完美适应各类车床铣床"
+        ]
+      },
+      "en": {
+        "title": "Submersible Cooling Pump",
+        "desc": "Dedicated submersible pump for machine tool cutting fluids and coolants. Featuring high flow and high head circulation, it quickly removes the intense heat generated during cutting and preserves dimensional accuracy of precision-machined parts.",
+        "price": "Volume discount by specification",
+        "specs": [
+          "Fully submersible high-efficiency cooling motor",
+          "Corrosion-resistant lightweight impeller",
+          "Built-in large-flow anti-clog intake screen",
+          "Perfect fit for various lathes and milling machines"
+        ]
+      }
+    }
   },
   {
     "id": "p7",
@@ -116,7 +326,42 @@
       "高壓大容量耐爆抗震箱體",
       "異常油壓過載自動洩壓保護",
       "數字化智能即時面板顯示"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "間歇自動注油機 (進階款)",
+        "desc": "專為複雜大型管路系統設計的進階電動給油裝置。輸出壓力更強、吐出量更精準，並支援 PLC 集中訊號連線控制，達成工業 4.0 自動化監控。",
+        "price": "出口商專案報價",
+        "specs": [
+          "支援遠端 PLC 訊號連線控制",
+          "高壓大容量耐爆抗震箱體",
+          "異常油壓過載自動洩壓保護",
+          "數字化智能即時面板顯示"
+        ]
+      },
+      "zh-CN": {
+        "title": "间歇自动注油机（进阶款）",
+        "desc": "专为复杂大型管路系统设计的进阶电动给油装置。输出压力更强、吐出量更精准，并支持 PLC 集中信号连接控制，实现工业 4.0 自动化监控。",
+        "price": "出口商专案报价",
+        "specs": [
+          "支持远程 PLC 信号连接控制",
+          "高压大容量耐爆抗震箱体",
+          "异常油压过载自动泄压保护",
+          "数字化智能即时面板显示"
+        ]
+      },
+      "en": {
+        "title": "Intermittent Automatic Lubricator (Advanced Model)",
+        "desc": "Advanced electric lubrication unit designed for complex, large-scale piping systems. It delivers higher output pressure, more precise metering, and supports centralized PLC signal control to achieve Industry 4.0 automation monitoring.",
+        "price": "Project quotation",
+        "specs": [
+          "Supports remote PLC signal control",
+          "High-pressure, large-capacity explosion-resistant cabinet",
+          "Automatic pressure relief under abnormal oil-pressure overload",
+          "Digital intelligent real-time panel display"
+        ]
+      }
+    }
   },
   {
     "id": "p8",
@@ -133,7 +378,42 @@
       "高耐壓防爆安全管路材料",
       "防脫落一體化快插結構",
       "規格完整相容各廠牌油路"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "手動給油裝置與配管材料",
+        "desc": "完整配套配管方案。包含精密切削之各式分配器、接頭、銅管、高壓尼龍管等配管耗材，緊密咬合不漏油，適用於各類型油路佈局拓撲。",
+        "price": "依規格量大優惠",
+        "specs": [
+          "高強度黃銅切削抗磨接頭",
+          "高耐壓防爆安全管路材料",
+          "防脫落一體化快插結構",
+          "規格完整相容各廠牌油路"
+        ]
+      },
+      "zh-CN": {
+        "title": "手动给油装置与配管材料",
+        "desc": "完整配套配管方案。包含精密切削之各式分配器、接头、铜管、高压尼龙管等配管耗材，紧密咬合不漏油，适用于各类油路布局拓扑。",
+        "price": "依规格量大优惠",
+        "specs": [
+          "高强度黄铜切削抗磨接头",
+          "高耐压防爆安全管路材料",
+          "防脱落一体化快插结构",
+          "规格完整相容各品牌油路"
+        ]
+      },
+      "en": {
+        "title": "Manual Lubrication Unit & Piping Materials",
+        "desc": "A complete piping solution package. It includes precision-machined distributors, fittings, copper tubes, high-pressure nylon tubing, and other consumables designed for tight, leak-free connections across various oil circuit layouts.",
+        "price": "Volume discount by specification",
+        "specs": [
+          "High-strength brass wear-resistant fittings",
+          "High-pressure explosion-safe piping material",
+          "One-piece anti-fall quick-connect structure",
+          "Full compatibility with various oil circuit brands"
+        ]
+      }
+    }
   },
   {
     "id": "p9",
@@ -150,7 +430,42 @@
       "超低運轉震動與噪音控制",
       "具備連續運轉低溫升特性",
       "外殼防塵防水絕緣等級高"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "單向運轉給油泵浦馬達組",
+        "desc": "一體化全包覆式單向運轉齒輪幫浦配馬達組。出廠前皆經過嚴苛動平衡測試，運轉噪音極低、算力穩定，專為需要高妥善率的封閉式連續油路打造。",
+        "price": "批發採購諮詢",
+        "specs": [
+          "馬達與幫浦一體化精密聯軸",
+          "超低運轉震動與噪音控制",
+          "具備連續運轉低溫升特性",
+          "外殼防塵防水絕緣等級高"
+        ]
+      },
+      "zh-CN": {
+        "title": "单向运转给油泵浦马达组",
+        "desc": "一体化全包覆式单向运转齿轮泵浦配马达组。出厂前均经过严格动平衡测试，运转噪音极低、算力稳定，专为需要高妥善率的封闭式连续油路打造。",
+        "price": "批发采购咨询",
+        "specs": [
+          "马达与泵浦一体化精密联轴",
+          "超低运转震动与噪音控制",
+          "具备连续运转低温升特性",
+          "外壳防尘防水绝缘等级高"
+        ]
+      },
+      "en": {
+        "title": "One-way Lubrication Pump Motor Assembly",
+        "desc": "Fully enclosed one-way gear pump with integrated motor assembly. Prior to shipment, each unit undergoes strict dynamic balance testing, resulting in extremely low noise and stable performance for closed-loop continuous oil circuits requiring high reliability.",
+        "price": "Wholesale inquiry",
+        "specs": [
+          "Integrated precision motor-pump coupling",
+          "Ultra-low vibration and noise control",
+          "Low-temperature rise during continuous operation",
+          "Dust-proof, water-resistant insulation shell"
+        ]
+      }
+    }
   },
   {
     "id": "p10",
@@ -167,7 +482,42 @@
       "自帶封閉式循環動力總成",
       "高扭力馬達低速推進不卡死",
       "簡化機械外圍組裝空間結構"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "擺動給油泵浦馬達組",
+        "desc": "將往復擺動油泵與低速高轉矩電機完美結合的動力總成。無須藉由外部轉動件，在通電後即可透過內部凸輪機構自動轉換為高壓強制給油模式。",
+        "price": "批發採購諮詢",
+        "specs": [
+          "內置高強度抗磨推桿凸輪",
+          "自帶封閉式循環動力總成",
+          "高扭力馬達低速推進不卡死",
+          "簡化機械外圍組裝空間結構"
+        ]
+      },
+      "zh-CN": {
+        "title": "摆动给油泵浦马达组",
+        "desc": "将往复摆动油泵与低速高扭矩电机完美结合的动力总成。无需借由外部转动件，在通电后即可通过内部凸轮机构自动转换为高压强制给油模式。",
+        "price": "批发采购咨询",
+        "specs": [
+          "内置高强度抗磨推杆凸轮",
+          "自带封闭式循环动力总成",
+          "高扭力马达低速推进不卡死",
+          "简化机械外围组装空间结构"
+        ]
+      },
+      "en": {
+        "title": "Oscillating Lubrication Pump Motor Assembly",
+        "desc": "A powertrain combining a reciprocating oscillating oil pump with a low-speed high-torque motor. Without external rotating parts, the internal cam mechanism automatically switches to high-pressure forced lubrication mode once energized.",
+        "price": "Wholesale inquiry",
+        "specs": [
+          "Built-in high-strength wear-resistant pushrod cam",
+          "Self-contained closed-cycle power unit",
+          "High-torque motor with low-speed smooth drive",
+          "Reduced surrounding mechanical assembly space"
+        ]
+      }
+    }
   },
   {
     "id": "p11",
@@ -184,7 +534,42 @@
       "內置高壓縮強制大出油柱塞",
       "專為超高黏度特殊油質開發",
       "全金屬雙重防油封防漏結構"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "重油擺動給油泵浦馬達組",
+        "desc": "極高黏度重油專用動力幫浦組。採用大出力的重規馬達配合強化齒輪減速機構，專為港口機械、鋼廠高溫齒輪箱等極端重工業環境設計。",
+        "price": "出口商專案報價",
+        "specs": [
+          "重規高瓦數抗過載防護馬達",
+          "內置高壓縮強制大出油柱塞",
+          "專為超高黏度特殊油質開發",
+          "全金屬雙重防油封防漏結構"
+        ]
+      },
+      "zh-CN": {
+        "title": "重油摆动给油泵浦马达组",
+        "desc": "极高粘度重油专用动力泵浦组。采用大出力的重规马达配合强化齿轮减速机构，专为港口机械、钢厂高温齿轮箱等极端重工业环境设计。",
+        "price": "出口商专案报价",
+        "specs": [
+          "重规高瓦数抗过载防护马达",
+          "内置高压缩强制大出油柱塞",
+          "专为超高粘度特殊油质开发",
+          "全金属双重防油封防漏结构"
+        ]
+      },
+      "en": {
+        "title": "Heavy-Oil Oscillating Pump Motor Assembly",
+        "desc": "Heavy-duty pumping unit for ultra-high-viscosity oils. It uses a high-output heavy-duty motor combined with a reinforced gear reduction mechanism, specifically designed for extreme heavy-industrial environments such as port equipment and high-temperature steel mill gearboxes.",
+        "price": "Project quotation",
+        "specs": [
+          "Heavy-duty high-power overload-protected motor",
+          "Built-in high-compression forced large-output plunger",
+          "Developed for ultra-high-viscosity specialty oils",
+          "All-metal dual oil-seal leak-proof structure"
+        ]
+      }
+    }
   },
   {
     "id": "p12",
@@ -201,6 +586,41 @@
       "金屬反光背板便於視察油位",
       "不鏽鋼精密防蟲防雜質網",
       "附帶高耐油橡膠密合防漏墊"
-    ]
+    ],
+    "translations": {
+      "zh-TW": {
+        "title": "高精密濾油網與油面計組",
+        "desc": "維良生產之各式油箱周邊配件。包含高透光、耐高溫防爆玻璃油面計，以及初級進油防護濾網，協助操作人員隨時準確掌控機械油位安全線。",
+        "price": "現貨庫存供應",
+        "specs": [
+          "高透光抗衝擊雙重刻度視窗",
+          "金屬反光背板便於視察油位",
+          "不鏽鋼精密防蟲防雜質網",
+          "附帶高耐油橡膠密合防漏墊"
+        ]
+      },
+      "zh-CN": {
+        "title": "高精密滤油网与油面计组",
+        "desc": "维良生产之各式油箱周边配件。包含高透光、耐高温防爆玻璃油面计，以及初级进油防护滤网，协助操作人员随时准确掌控机械油位安全线。",
+        "price": "现货库存供应",
+        "specs": [
+          "高透光抗冲击双重刻度视窗",
+          "金属反光背板便于查看油位",
+          "不锈钢精密防虫防杂质网",
+          "附带高耐油橡胶密合防漏垫"
+        ]
+      },
+      "en": {
+        "title": "High-Precision Oil Filter Mesh & Level Gauge Set",
+        "desc": "A range of tank peripheral accessories produced by ZEN LOON. It includes high-transparency, heat-resistant explosion-proof glass oil level gauges and primary inlet protective filter screens that help operators keep an accurate view of safe oil levels at all times.",
+        "price": "In-stock supply",
+        "specs": [
+          "High-transparency impact-resistant dual-scale window",
+          "Metal reflective backplate for clearer oil-level visibility",
+          "Precision stainless-steel mesh to block insects and debris",
+          "Includes high-oil-resistant rubber sealing gasket"
+        ]
+      }
+    }
   }
 ]

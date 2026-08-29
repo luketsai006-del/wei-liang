@@ -1,0 +1,230 @@
+{
+  "zh-TW": {
+    "nav": {
+      "home": "首頁",
+      "about": "關於我們",
+      "products": "產品中心",
+      "contact": "聯絡我們"
+    },
+    "hero": {
+      "tag": "QUALITY & EXCELLENCE",
+      "title": "精密集中潤滑系統",
+      "accent": "驅動工業機械核心",
+      "desc": "研發與製造經驗，提供全系列集中潤滑裝置、空油壓器具、過濾器及各種機器之精密油路配件。",
+      "cta": "瀏覽核心產品型錄"
+    },
+    "about": {
+      "tag": "ABOUT ZEN LOON",
+      "title": "堅持卓越品質，值得信賴的空油壓配件戰略夥伴",
+      "desc": "維良企業股份有限公司本著多年來的努力與經驗，提供您一系列完整的集中潤滑系統、空油壓器具、過濾器、各種機器之油路配件。我們從最小的一顆套件螺帽，至精密複雜的電動給油組體，皆秉持著最高的製程標準，深得海內外自動化加工與機床大廠的青睞。",
+      "card1Title": "國際認證",
+      "card1Text": "全系列核心產品皆通過歐盟 CE 安全認證，符合國際機械防護標準。",
+      "card2Title": "誠心服務",
+      "card2Text": "真誠期待有機會為您效勞，提供客製化油路設計與完備的配管技術指教。"
+    },
+    "products": {
+      "tag": "PRODUCT CENTER",
+      "title": "核心產品與範疇",
+      "empty": "暫無相關產品，歡迎點擊下方發送詢價單諮詢。",
+      "detail": "產品詳情",
+      "filterAll": "全部產品",
+      "filterLubrication": "集中注油機與配管",
+      "filterPumps": "給油泵浦與馬達組",
+      "filterFilters": "過濾器與油面計",
+      "categoryLubrication": "注油與配管",
+      "categoryPumps": "泵浦馬達組",
+      "categoryFilters": "過濾與周邊"
+    },
+    "contact": {
+      "tag": "CONTACT US",
+      "title": "啟動您的業務採購與諮詢",
+      "desc": "不論是批發、出口合作或特定機械精密配件開發，歡迎填寫下方表單，我們將儘速回覆。",
+      "form": {
+        "name": "公司 / 閣下姓名 *",
+        "email": "電子信箱 *",
+        "subject": "洽談主旨 *",
+        "message": "需求詳情描述 *",
+        "placeholderName": "例如：維良公司 陳經理",
+        "placeholderEmail": "example@company.com",
+        "selectProject": "請選擇項目",
+        "optionLubrication": "集中潤滑給油裝置採購",
+        "optionPumps": "各式泵浦與馬達組批發",
+        "optionFilters": "管路配件與過濾配件詢價",
+        "optionOther": "其他技術指教與經銷合作",
+        "messagePlaceholder": "請描述您的機械型號、所需配件類別或預計採購數量...",
+        "charUnit": "字",
+        "submit": "送出諮詢與詢價單",
+        "sending": "詢價單發送中..."
+      },
+      "successAlert": "✨ 詢價單已成功送達維良企業！我們將儘速與您聯繫回信。",
+      "errorAlert": "❌ 發送失敗，請確認代碼開頭的金鑰配置與 EmailJS 後台設定是否吻合。",
+      "mailSubjectPrefix": "維良官網詢價"
+    },
+    "modal": {
+      "tradeMode": "貿易模式：",
+      "specsTitle": "產品精密技術規格",
+      "consult": "發送此機械設備詢價單",
+      "thumbAlt": "產品縮圖"
+    },
+    "footer": {
+      "company": "維良企業股份有限公司",
+      "addressTitle": "公司地址：",
+      "phoneTitle": "聯絡電話：",
+      "faxTitle": "傳真號碼：",
+      "websiteTitle": "官方網址：",
+      "copyright": "© 2026 維良企業股份有限公司 (ZEN LOON). All rights reserved. 版權所有 翻印必究"
+    }
+  },
+  "zh-CN": {
+    "nav": {
+      "home": "首页",
+      "about": "关于我们",
+      "products": "产品中心",
+      "contact": "联系我们"
+    },
+    "hero": {
+      "tag": "QUALITY & EXCELLENCE",
+      "title": "精密集中润滑系统",
+      "accent": "驱动工业机械核心",
+      "desc": "研发与制造经验，提供全系列集中润滑装置、空油压器具、过滤器及各类机器之精密油路配件。",
+      "cta": "浏览核心产品型录"
+    },
+    "about": {
+      "tag": "ABOUT ZEN LOON",
+      "title": "坚持卓越品质，值得信赖的空油压配件战略伙伴",
+      "desc": "维良企业股份有限公司本着多年来的努力与经验，为您提供一系列完整的集中润滑系统、空油压器具、过滤器、各类机器之油路配件。我们从最小的一颗套件螺帽，到精密复杂的电动给油组件，皆秉持最高的工艺标准，深得海内外自动化加工与机床大厂的青睐。",
+      "card1Title": "国际认证",
+      "card1Text": "全系列核心产品均通过欧盟 CE 安全认证，符合国际机械防护标准。",
+      "card2Title": "真诚服务",
+      "card2Text": "真诚期待有机会为您效劳，提供客制化油路设计与完备的管路技术指导。"
+    },
+    "products": {
+      "tag": "PRODUCT CENTER",
+      "title": "核心产品与范畴",
+      "empty": "暂无相关产品，欢迎点击下方发送询价单咨询。",
+      "detail": "产品详情",
+      "filterAll": "全部产品",
+      "filterLubrication": "集中注油机与配管",
+      "filterPumps": "给油泵浦与马达组",
+      "filterFilters": "过滤器与油面计",
+      "categoryLubrication": "注油与配管",
+      "categoryPumps": "泵浦马达组",
+      "categoryFilters": "过滤与周边"
+    },
+    "contact": {
+      "tag": "CONTACT US",
+      "title": "启动您的业务采购与咨询",
+      "desc": "无论是批发、出口合作或特定机械精密配件开发，欢迎填写下方表单，我们将尽快回复。",
+      "form": {
+        "name": "公司 / 您的姓名 *",
+        "email": "电子邮箱 *",
+        "subject": "洽谈主题 *",
+        "message": "需求详细描述 *",
+        "placeholderName": "例如：维良公司 陈经理",
+        "placeholderEmail": "example@company.com",
+        "selectProject": "请选择项目",
+        "optionLubrication": "集中润滑给油装置采购",
+        "optionPumps": "各式泵浦与马达组批发",
+        "optionFilters": "管路配件与过滤配件询价",
+        "optionOther": "其他技术指导与经销合作",
+        "messagePlaceholder": "请描述您的机械型号、所需配件类别或预计采购数量...",
+        "charUnit": "字",
+        "submit": "提交咨询与询价单",
+        "sending": "询价单发送中..."
+      },
+      "successAlert": "✨ 询价单已成功送达维良企业！我们将尽快与您联系回信。",
+      "errorAlert": "❌ 发送失败，请确认代码开头的密钥配置与 EmailJS 后台设置是否一致。",
+      "mailSubjectPrefix": "维良官网询价"
+    },
+    "modal": {
+      "tradeMode": "贸易模式：",
+      "specsTitle": "产品精密技术规格",
+      "consult": "发送此机械设备询价单",
+      "thumbAlt": "产品缩图"
+    },
+    "footer": {
+      "company": "维良企业股份有限公司",
+      "addressTitle": "公司地址：",
+      "phoneTitle": "联系电话：",
+      "faxTitle": "传真号码：",
+      "websiteTitle": "官方网址：",
+      "copyright": "© 2026 维良企业股份有限公司 (ZEN LOON). All rights reserved. 版权所有 翻印必究"
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "products": "Products",
+      "contact": "Contact"
+    },
+    "hero": {
+      "tag": "QUALITY & EXCELLENCE",
+      "title": "Precision Centralized Lubrication",
+      "accent": "Powering Industrial Machinery",
+      "desc": "With strong R&D and manufacturing expertise, we provide a full line of centralized lubrication equipment, pneumatic-hydraulic tools, filters, and precision oil circuit components for industrial machinery.",
+      "cta": "Explore Product Catalog"
+    },
+    "about": {
+      "tag": "ABOUT ZEN LOON",
+      "title": "Committed to outstanding quality and trusted oil-hydraulic component solutions",
+      "desc": "ZEN LOON CORPORATION has built its reputation through years of expertise and dedication, offering complete centralized lubrication systems, pneumatic-hydraulic components, filters, and machine oil-path parts. From the smallest fastener to sophisticated automated lubrication assemblies, we uphold the highest manufacturing standards and serve leading automation and machine tool manufacturers worldwide.",
+      "card1Title": "International Certification",
+      "card1Text": "Our product range passes CE safety certification and complies with international machinery protection standards.",
+      "card2Title": "Customer-first Service",
+      "card2Text": "We welcome the opportunity to support your customized oil circuit design and complete piping guidance for every project."
+    },
+    "products": {
+      "tag": "PRODUCT CENTER",
+      "title": "Core Products & Scope",
+      "empty": "No matching products at the moment. Feel free to send an inquiry below.",
+      "detail": "Product Details",
+      "filterAll": "All Products",
+      "filterLubrication": "Lubrication Units & Piping",
+      "filterPumps": "Oil Pumps & Motor Assemblies",
+      "filterFilters": "Filters & Oil Level Indicators",
+      "categoryLubrication": "Lubrication & Piping",
+      "categoryPumps": "Pump Motor Set",
+      "categoryFilters": "Filtration & Accessories"
+    },
+    "contact": {
+      "tag": "CONTACT US",
+      "title": "Start Your Procurement and Consultation",
+      "desc": "Whether for wholesale, export collaboration, or custom precision components, please fill out the form and we will respond as soon as possible.",
+      "form": {
+        "name": "Company / Your Name *",
+        "email": "Email Address *",
+        "subject": "Inquiry Topic *",
+        "message": "Project Details *",
+        "placeholderName": "Example: ZEN LOON Ltd. - Mr. Chen",
+        "placeholderEmail": "example@company.com",
+        "selectProject": "Please select a topic",
+        "optionLubrication": "Centralized Lubrication Equipment Purchase",
+        "optionPumps": "Pump and Motor Assembly Wholesale Inquiry",
+        "optionFilters": "Piping and Filter Parts Quotation",
+        "optionOther": "Technical Guidance / Distribution Partnership",
+        "messagePlaceholder": "Please describe your machine model, required components, or expected purchase volume...",
+        "charUnit": "chars",
+        "submit": "Submit Quotation Request",
+        "sending": "Sending inquiry..."
+      },
+      "successAlert": "✨ Your inquiry has been sent successfully. We will contact you shortly.",
+      "errorAlert": "❌ Sending failed. Please verify the EmailJS configuration and credentials in the backend.",
+      "mailSubjectPrefix": "ZEN LOON Inquiry"
+    },
+    "modal": {
+      "tradeMode": "Trade model: ",
+      "specsTitle": "Technical Specifications",
+      "consult": "Request Quotation for This Equipment",
+      "thumbAlt": "Product thumbnail"
+    },
+    "footer": {
+      "company": "ZEN LOON CORPORATION",
+      "addressTitle": "Address: ",
+      "phoneTitle": "Phone: ",
+      "faxTitle": "Fax: ",
+      "websiteTitle": "Website: ",
+      "copyright": "© 2026 ZEN LOON CORPORATION. All rights reserved."
+    }
+  }
+}

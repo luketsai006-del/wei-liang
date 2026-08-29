@@ -4,7 +4,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="維良企業股份有限公司提供專業集中潤滑系統、空油壓器具、過濾器與機械油路配件，服務於工業自動化、機床、製造與出口採購需求。">
+    <meta name="keywords" content="維良企業股份有限公司, 集中潤滑系統, 空油壓器具, 機械油路配件, 給油泵浦, 過濾器, 機床配件, 工業潤滑, export, OEM, 批發採購">
+    <meta name="author" content="維良企業股份有限公司">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0f172a">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="維良企業股份有限公司 | 專業集中潤滑系統、空油壓器具與機械油路配件製造商">
+    <meta property="og:description" content="專業集中潤滑系統、空油壓器具與機械油路配件製造商，提供精密潤滑解決方案與客製化採購服務。">
+    <meta property="og:image" content="images/p41838.png">
+    <meta property="og:url" content="http://zenloon.com.tw/">
+    <meta property="og:site_name" content="維良企業股份有限公司">
+    <meta property="og:locale" content="zh_TW">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="維良企業股份有限公司 | 專業集中潤滑系統、空油壓器具與機械油路配件製造商">
+    <meta name="twitter:description" content="專業集中潤滑系統、空油壓器具與機械油路配件製造商，提供精密潤滑解決方案與客製化採購服務。">
+    <meta name="twitter:image" content="images/p41838.png">
+    <link rel="canonical" href="http://zenloon.com.tw/">
     <title>維良企業股份有限公司 | 專業集中潤滑系統、空油壓器具與機械油路配件製造商</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "維良企業股份有限公司",
+      "alternateName": "ZEN LOON CORPORATION",
+      "url": "http://zenloon.com.tw/",
+      "logo": "images/p41838.png",
+      "description": "專業集中潤滑系統、空油壓器具與機械油路配件製造商，提供工業潤滑、過濾、泵浦與機械流體系統解決方案。",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "新北市新莊區復興路3段56號",
+        "addressCountry": "TW"
+      },
+      "telephone": "+886-2-29948401",
+      "faxNumber": "+886-2-29934062",
+      "sameAs": [
+        "http://zenloon.com.tw"
+      ]
+    }
+    </script>
     <!-- 引入自訂 CSS 樣式檔 -->
     <link rel="stylesheet" href="style.css">
     <!-- 引入 EmailJS SDK -->
@@ -38,19 +76,24 @@
             </div>
 
             <div class="nav-links">
-                <a href="#home">首頁</a>
-                <a href="#about">關於我們</a>
-                <a href="#products">產品中心</a>
-                <a href="#contact">聯絡我們</a>
+                <a href="#home" data-i18n="nav.home">首頁</a>
+                <a href="#about" data-i18n="nav.about">關於我們</a>
+                <a href="#products" data-i18n="nav.products">產品中心</a>
+                <a href="#contact" data-i18n="nav.contact">聯絡我們</a>
+            </div>
+            <div class="lang-switcher" aria-label="language selector">
+                <button type="button" class="lang-btn active" data-lang="zh-TW">繁體</button>
+                <button type="button" class="lang-btn" data-lang="zh-CN">简体</button>
+                <button type="button" class="lang-btn" data-lang="en">EN</button>
             </div>
             <button id="menuToggleBtn" class="menu-burger-btn">☰</button>
         </div>
         <!-- 手機端選單 -->
         <div id="mobileMenu" class="hidden">
-            <a href="#home" class="mobile-nav-link">首頁</a>
-            <a href="#about" class="mobile-nav-link">關於我們</a>
-            <a href="#products" class="mobile-nav-link">產品中心</a>
-            <a href="#contact" class="mobile-nav-link">聯絡我們</a>
+            <a href="#home" class="mobile-nav-link" data-i18n="nav.home">首頁</a>
+            <a href="#about" class="mobile-nav-link" data-i18n="nav.about">關於我們</a>
+            <a href="#products" class="mobile-nav-link" data-i18n="nav.products">產品中心</a>
+            <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">聯絡我們</a>
         </div>
     </nav>
 
@@ -58,11 +101,14 @@
     <header id="home">
         <div class="max-w-7xl">
             <div class="space-y-6">
-                <span class="section-tag" style="color: #60a5fa;">QUALITY & EXCELLENCE</span>
-                <h1>精密集中潤滑系統<br><span>驅動工業機械核心</span></h1>
-                <p>研發與製造經驗，提供全系列集中潤滑裝置、空油壓器具、過濾器及各種機器之精密油路配件。</p>
+                <span class="section-tag" style="color: #60a5fa;" data-i18n="hero.tag">QUALITY & EXCELLENCE</span>
+                <h1>
+                    <span data-i18n="hero.title">精密集中潤滑系統</span><br>
+                    <span data-i18n="hero.accent">驅動工業機械核心</span>
+                </h1>
+                <p data-i18n="hero.desc">研發與製造經驗，提供全系列集中潤滑裝置、空油壓器具、過濾器及各種機器之精密油路配件。</p>
                 <div class="pt-2">
-                    <a href="#products" class="hero-btn">瀏覽核心產品型錄</a>
+                    <a href="#products" class="hero-btn" data-i18n="hero.cta">瀏覽核心產品型錄</a>
                 </div>
             </div>
         </div>
@@ -73,21 +119,21 @@
         <div class="max-w-7xl">
             <div class="grid">
                 <div class="space-y-4">
-                    <span class="section-tag">ABOUT ZEN LOON</span>
-                    <h2>堅持卓越品質，值得信賴的空油壓配件戰略夥伴</h2>
-                    <p>維良企業股份有限公司本著多年來的努力與經驗，提供您一系列完整的集中潤滑系統、空油壓器具、過濾器、各種機器之油路配件。我們從最小的一顆套件螺帽，至精密複雜的電動給油組體，皆秉持著最高的製程標準，深得海內外自動化加工與機床大廠的青睞。
+                    <span class="section-tag" data-i18n="about.tag">ABOUT ZEN LOON</span>
+                    <h2 data-i18n="about.title">堅持卓越品質，值得信賴的空油壓配件戰略夥伴</h2>
+                    <p data-i18n="about.desc">維良企業股份有限公司本著多年來的努力與經驗，提供您一系列完整的集中潤滑系統、空油壓器具、過濾器、各種機器之油路配件。我們從最小的一顆套件螺帽，至精密複雜的電動給油組體，皆秉持著最高的製程標準，深得海內外自動化加工與機床大廠的青睞。
                     </p>
                 </div>
                 <div class="about-cards">
                     <div class="about-card">
                         <div class="icon-box">🛡️</div>
-                        <h3>國際認證</h3>
-                        <p>全系列核心產品皆通過歐盟 CE 安全認證，符合國際機械防護標準。</p>
+                        <h3 data-i18n="about.card1Title">國際認證</h3>
+                        <p data-i18n="about.card1Text">全系列核心產品皆通過歐盟 CE 安全認證，符合國際機械防護標準。</p>
                     </div>
                     <div class="about-card">
                         <div class="icon-box">🔧</div>
-                        <h3>誠心服務</h3>
-                        <p>真誠期待有機會為您效勞，提供客製化油路設計與完備的配管技術指教。</p>
+                        <h3 data-i18n="about.card2Title">誠心服務</h3>
+                        <p data-i18n="about.card2Text">真誠期待有機會為您效勞，提供客製化油路設計與完備的配管技術指教。</p>
                     </div>
                 </div>
             </div>
@@ -98,8 +144,8 @@
     <section id="products">
         <div class="max-w-7xl">
             <div class="products-header">
-                <span class="section-tag">PRODUCT CENTER</span>
-                <h2 style="font-size: 2.25rem; font-weight: 900; color: #0f172a;">核心產品與範疇</h2>
+                <span class="section-tag" data-i18n="products.tag">PRODUCT CENTER</span>
+                <h2 style="font-size: 2.25rem; font-weight: 900; color: #0f172a;" data-i18n="products.title">核心產品與範疇</h2>
                 <div id="categoryContainer"></div>
             </div>
 
@@ -129,24 +175,24 @@
     <section id="contact">
         <div class="max-w-3xl">
             <div class="text-center">
-                <span class="section-tag">CONTACT US</span>
-                <h2>啟動您的業務採購與諮詢</h2>
-                <p>不論是批發、出口合作或特定機械精密配件開發，歡迎填寫下方表單，我們將儘速回覆。</p>
+                <span class="section-tag" data-i18n="contact.tag">CONTACT US</span>
+                <h2 data-i18n="contact.title">啟動您的業務採購與諮詢</h2>
+                <p data-i18n="contact.desc">不論是批發、出口合作或特定機械精密配件開發，歡迎填寫下方表單，我們將儘速回覆。</p>
             </div>
 
             <form id="contactForm">
                 <div class="form-grid">
                     <div class="form-group">
-                        <label>公司 / 閣下姓名 *</label>
-                        <input type="text" id="from_name" required placeholder="例如：維良公司 陳經理">
+                        <label data-i18n="contact.form.name">公司 / 閣下姓名 *</label>
+                        <input type="text" id="from_name" required data-i18n-placeholder="contact.form.placeholderName" placeholder="例如：維良公司 陳經理">
                     </div>
                     <div class="form-group">
-                        <label>電子信箱 *</label>
-                        <input type="email" id="reply_to" required placeholder="example@company.com">
+                        <label data-i18n="contact.form.email">電子信箱 *</label>
+                        <input type="email" id="reply_to" required data-i18n-placeholder="contact.form.placeholderEmail" placeholder="example@company.com">
                     </div>
                 </div>
                 <div class="form-group">
-                    <label>洽談主旨 *</label>
+                    <label data-i18n="contact.form.subject">洽談主旨 *</label>
                     <select id="subject" required>
                         <option value="" disabled selected>請選擇項目</option>
                         <option value="集中潤滑給油裝置採購">集中潤滑給油裝置採購</option>
@@ -156,17 +202,12 @@
                     </select>
                 </div>
                 <div class="form-group">
-                    <label>需求詳情描述 *</label>
-                    <textarea id="message" rows="4" required placeholder="請描述您的機械型號、所需配件類別或預計採購數量..."></textarea>
-                    <div class="char-count-wrapper"><span id="charCount">0</span>/500 字</div>
+                    <label data-i18n="contact.form.message">需求詳情描述 *</label>
+                    <textarea id="message" rows="4" required data-i18n-placeholder="contact.form.messagePlaceholder" placeholder="請描述您的機械型號、所需配件類別或預計採購數量..."></textarea>
+                    <div class="char-count-wrapper"><span id="charCount">0</span>/<span>500</span> <span id="charUnit">字</span></div>
                 </div>
 
-                <!-- 加上我不是機器人勾選框 -->
-                <!-- <div class="form-group" style="display: flex; justify-content: center; margin: 1.5rem 0;">
-                    <div class="g-recaptcha" data-sitekey="6LdR3G8tAAAAAKB7zBaSPdhj4zs4kDfb275O6NY9"></div>
-                </div> -->
-
-                <button type="submit" id="submitBtn">送出諮詢與詢價單</button>
+                <button type="submit" id="submitBtn" data-i18n="contact.form.submit">送出諮詢與詢價單</button>
             </form>
         </div>
     </section>
@@ -175,20 +216,20 @@
     <footer>
         <div class="max-w-7xl footer-grid">
             <div class="footer-brand">
-                <p>維良企業股份有限公司</p>
+                <p data-i18n="footer.company">維良企業股份有限公司</p>
                 <p style="font-size: 0.75rem; color: #64748b; font-weight: 500; margin-top: 0.25rem;">WEI LIANG
                     CORPORATION</p>
             </div>
             <div class="footer-contact-info">
-                <p><strong>公司地址：</strong>台灣新北市新莊區復興路3段56號</p>
-                <p><strong>聯絡電話：</strong>886-2-29948401 / 886-2-29948083</p>
-                <p><strong>傳真號碼：</strong>886-2-29934062</p>
-                <p><strong>官方網址：</strong><a href="http://zenloon.com.tw" target="_blank"
+                <p><strong data-i18n="footer.addressTitle">公司地址：</strong>台灣新北市新莊區復興路3段56號</p>
+                <p><strong data-i18n="footer.phoneTitle">聯絡電話：</strong>886-2-29948401 / 886-2-29948083</p>
+                <p><strong data-i18n="footer.faxTitle">傳真號碼：</strong>886-2-29934062</p>
+                <p><strong data-i18n="footer.websiteTitle">官方網址：</strong><a href="http://zenloon.com.tw" target="_blank"
                         style="color: #3b82f6; text-decoration: underline;">://zenloon.com.tw</a></p>
             </div>
         </div>
         <div class="footer-copyright">
-            <p>&copy; 2026 維良企業股份有限公司 (ZEN LOON). All rights reserved. 版權所有 翻印必究</p>
+            <p data-i18n="footer.copyright">&copy; 2026 維良企業股份有限公司 (ZEN LOON). All rights reserved. 版權所有 翻印必究</p>
         </div>
     </footer>
 
