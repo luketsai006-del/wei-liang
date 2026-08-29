@@ -69,9 +69,13 @@
     "footer": {
       "company": "維良企業股份有限公司",
       "addressTitle": "公司地址：",
+      "addressValue": "台灣新北市新莊區復興路3段56號",
       "phoneTitle": "聯絡電話：",
+      "phoneValue": "886-2-29948401 / 886-2-29948083",
       "faxTitle": "傳真號碼：",
+      "faxValue": "886-2-29934062",
       "websiteTitle": "官方網址：",
+      "websiteValue": "//zenloon.com.tw",
       "copyright": "© 2026 維良企業股份有限公司 (ZEN LOON). All rights reserved. 版權所有 翻印必究"
     }
   },
@@ -145,9 +149,13 @@
     "footer": {
       "company": "维良企业股份有限公司",
       "addressTitle": "公司地址：",
+      "addressValue": "台湾新北市新庄区复兴路3段56号",
       "phoneTitle": "联系电话：",
+      "phoneValue": "886-2-29948401 / 886-2-29948083",
       "faxTitle": "传真号码：",
+      "faxValue": "886-2-29934062",
       "websiteTitle": "官方网址：",
+      "websiteValue": "//zenloon.com.tw",
       "copyright": "© 2026 维良企业股份有限公司 (ZEN LOON). All rights reserved. 版权所有 翻印必究"
     }
   },
@@ -221,9 +229,13 @@
     "footer": {
       "company": "ZEN LOON CORPORATION",
       "addressTitle": "Address: ",
-      "phoneTitle": "Phone: ",
-      "faxTitle": "Fax: ",
-      "websiteTitle": "Website: ",
+      "addressValue": "No. 56, Sec. 3, Fuxing Rd., Xinzhuang Dist., New Taipei City, Taiwan",
+      "phoneTitle": "Phone:",
+      "phoneValue": "+886-2-29948401 / +886-2-29948083",
+      "faxTitle": "Fax:",
+      "faxValue": "+886-2-29934062",
+      "websiteTitle": "Website:",
+      "websiteValue": "//zenloon.com.tw",
       "copyright": "© 2026 ZEN LOON CORPORATION. All rights reserved."
     }
   }
