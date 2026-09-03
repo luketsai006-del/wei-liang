@@ -64,7 +64,9 @@
       "tradeMode": "貿易模式：",
       "specsTitle": "產品精密技術規格",
       "consult": "發送此機械設備詢價單",
-      "thumbAlt": "產品縮圖"
+      "thumbAlt": "產品縮圖",
+      "hint": "雙擊放大 • 捏合縮放 • 拖曳平移",
+      "hintDismiss": "不再顯示"
     },
     "footer": {
       "company": "維良企業股份有限公司",
@@ -144,7 +146,9 @@
       "tradeMode": "贸易模式：",
       "specsTitle": "产品精密技术规格",
       "consult": "发送此机械设备询价单",
-      "thumbAlt": "产品缩图"
+      "thumbAlt": "产品缩图",
+      "hint": "双击放大 • 捏合缩放 • 拖拽平移",
+      "hintDismiss": "不再显示"
     },
     "footer": {
       "company": "维良企业股份有限公司",
@@ -224,7 +228,9 @@
       "tradeMode": "Trade model: ",
       "specsTitle": "Technical Specifications",
       "consult": "Request Quotation for This Equipment",
-      "thumbAlt": "Product thumbnail"
+      "thumbAlt": "Product thumbnail",
+      "hint": "Double-click to zoom • Pinch to zoom • Drag to pan",
+      "hintDismiss": "Don't show again"
     },
     "footer": {
       "company": "ZEN LOON CORPORATION",

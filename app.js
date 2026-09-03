@@ -319,9 +319,17 @@ function openModal(id) {
     thumbButtons.forEach((btn) => {
         btn.addEventListener('click', function () {
             const clickedImgSrc = this.querySelector('img').getAttribute('src');
-            document.getElementById('modalBigImg').setAttribute('src', clickedImgSrc);
+            const bigImg = document.getElementById('modalBigImg');
+            if (bigImg) bigImg.setAttribute('src', clickedImgSrc);
             thumbButtons.forEach((b) => b.classList.remove('active-thumb'));
             this.classList.add('active-thumb');
+            try {
+                const modalEl = document.getElementById('productModal');
+                if (modalEl && modalEl._zoom) {
+                    modalEl._zoom.destroy();
+                    modalEl._zoom = new ZoomPan(document.getElementById('modalBigImg'), { min: 1, max: 4, lerp: 0.22, friction: 0.87, resistance: 0.18, resistance2: 0.12, velocityMultiplier: 12 });
+                }
+            } catch (e) { /* ignore */ }
         });
     });
 
@@ -382,6 +390,18 @@ function openModal(id) {
         const img = document.getElementById('modalBigImg');
         if (!img) return;
         img.style.willChange = 'transform';
+
+        // If ZoomPan module is available, use it for modal image (provides pinch/dblclick/pan/momentum)
+        try {
+            if (window.ZoomPan) {
+                modal._zoom = new ZoomPan(img, { min: 1, max: 4, lerp: 0.22, friction: 0.87, resistance: 0.18, resistance2: 0.12, velocityMultiplier: 12 });
+                // still bind click to open overlay (but avoid when dragging)
+                const _onClickToOverlay = (e) => { try { if (modal._zoom && modal._zoom.state && modal._zoom.state.dragging) return; openImageFullscreen(id); } catch (err) { console.warn(err); } };
+                img.addEventListener('click', _onClickToOverlay);
+                modal._zoomClick = _onClickToOverlay;
+                return; // ZoomPan handles other events internally
+            }
+        } catch (e) { console.warn('ZoomPan init for modal failed', e); }
 
         let state = {
             scale: 1,
@@ -693,9 +713,18 @@ async function openImageFullscreen(id) {
     const btnReset = controls.querySelector('.fs-zoom-reset');
 
     const step = 0.25;
-    const onCtrlIn = (ev) => { state.targetScale = clamp(state.targetScale + step, state.min, state.max); state.targetX = 0; state.targetY = 0; startLoop(); };
-    const onCtrlOut = (ev) => { state.targetScale = clamp(state.targetScale - step, state.min, state.max); if (state.targetScale <= 1.01) { state.targetScale = 1; state.targetX = 0; state.targetY = 0; } startLoop(); };
-    const onCtrlReset = (ev) => { state.targetScale = 1; state.targetX = 0; state.targetY = 0; img.style.transformOrigin = ''; startLoop(); };
+    const onCtrlIn = (ev) => {
+        if (overlay && overlay._zoom) { try { overlay._zoom.zoomIn(); } catch(e){}; return; }
+        state.targetScale = clamp(state.targetScale + step, state.min, state.max); state.targetX = 0; state.targetY = 0; startLoop();
+    };
+    const onCtrlOut = (ev) => {
+        if (overlay && overlay._zoom) { try { overlay._zoom.zoomOut(); } catch(e){}; return; }
+        state.targetScale = clamp(state.targetScale - step, state.min, state.max); if (state.targetScale <= 1.01) { state.targetScale = 1; state.targetX = 0; state.targetY = 0; } startLoop();
+    };
+    const onCtrlReset = (ev) => {
+        if (overlay && overlay._zoom) { try { overlay._zoom.reset(); } catch(e){}; return; }
+        state.targetScale = 1; state.targetX = 0; state.targetY = 0; img.style.transformOrigin = ''; startLoop();
+    };
 
     // aria-controls for assistive tech
     try { btnIn.setAttribute('aria-controls', img.id); btnOut.setAttribute('aria-controls', img.id); btnReset.setAttribute('aria-controls', img.id); } catch (e) {}
@@ -714,6 +743,10 @@ async function openImageFullscreen(id) {
 
     // wheel zoom (centered at cursor)
     const onWheel = (e) => {
+        if (overlay && overlay._zoom && typeof overlay._zoom._onWheel === 'function') {
+            try { overlay._zoom._onWheel(e); } catch (err) {}
+            return;
+        }
         if (!e || typeof e.preventDefault === 'function') e.preventDefault();
         const delta = -e.deltaY || e.wheelDelta || -e.detail;
         const zoomFactor = delta > 0 ? 1.06 : 0.94;
@@ -727,7 +760,7 @@ async function openImageFullscreen(id) {
         state.targetY = cy - localY * state.targetScale;
         startLoop();
     };
-    overlay.addEventListener('wheel', onWheel, { passive: false });
+    if (!overlay._zoom) overlay.addEventListener('wheel', onWheel, { passive: false });
 
     // focus trapping inside overlay
     const getFocusable = (container) => Array.from(container.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])')).filter(el => el.offsetParent !== null);
@@ -773,160 +806,28 @@ async function openImageFullscreen(id) {
 
     // NOTE: do not request native fullscreen; overlay fills viewport only
 
-    // smoothed zoom/pan for overlay with momentum
-    let state = {
-        scale: 1,
-        targetScale: 1,
-        min: 1,
-        max: 4,
-        startX: 0,
-        startY: 0,
-        lastX: 0,
-        lastY: 0,
-        translateX: 0,
-        translateY: 0,
-        targetX: 0,
-        targetY: 0,
-        dragging: false,
-        pinchDist: 0,
-        pinchStart: 1,
-        pinchCenter: null,
-        vx: 0,
-        vy: 0,
-        animId: null,
-        prevMoveX: 0,
-        prevMoveY: 0,
-        lastMoveTime: 0
-    };
-
-    const visual = { s: 1, x: 0, y: 0 };
-
-    function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
-
-    function apply() { img.style.transform = `translate(${visual.x}px, ${visual.y}px) scale(${visual.s})`; }
-
-    function startLoop() {
-        if (state.animId) return;
-        let lastTs = performance.now();
-        const friction = 0.87;
-        const lerp = (a,b,t) => a + (b-a)*t;
-        function loop(ts) {
-            const dt = Math.min(32, ts - lastTs) / 16.666;
-            lastTs = ts;
-            visual.s = lerp(visual.s, state.targetScale, 0.22);
-            visual.x = lerp(visual.x, state.targetX, 0.22);
-            visual.y = lerp(visual.y, state.targetY, 0.22);
-
-                // soft elastic resistance near bounds (allow pull but apply resistance)
-                try {
-                    const rect = img.getBoundingClientRect();
-                    const maxX = Math.max(0, (rect.width * state.targetScale - window.innerWidth) / 2);
-                    const maxY = Math.max(0, (rect.height * state.targetScale - window.innerHeight) / 2);
-                    const resistance = 0.18;
-                    if (state.targetX > maxX) state.targetX = maxX + (state.targetX - maxX) * resistance;
-                    if (state.targetX < -maxX) state.targetX = -maxX + (state.targetX + maxX) * resistance;
-                    if (state.targetY > maxY) state.targetY = maxY + (state.targetY - maxY) * resistance;
-                    if (state.targetY < -maxY) state.targetY = -maxY + (state.targetY + maxY) * resistance;
-                } catch (e) {}
-
-                if (!state.dragging) {
-                    state.vx *= Math.pow(friction, dt);
-                    state.vy *= Math.pow(friction, dt);
-                    if (Math.abs(state.vx) > 0.01 || Math.abs(state.vy) > 0.01) {
-                        state.targetX += state.vx * dt * 8; // reduced multiplier to lessen rebound
-                        state.targetY += state.vy * dt * 8;
-                    } else { state.vx = 0; state.vy = 0; }
-                }
-
-                // final soft resistance after momentum (reduce overshoot gently)
-                try {
-                    const rect2 = img.getBoundingClientRect();
-                    const maxX2 = Math.max(0, (rect2.width * state.targetScale - window.innerWidth) / 2);
-                    const maxY2 = Math.max(0, (rect2.height * state.targetScale - window.innerHeight) / 2);
-                    const resistance2 = 0.12;
-                    if (state.targetX > maxX2) state.targetX = maxX2 + (state.targetX - maxX2) * resistance2;
-                    if (state.targetX < -maxX2) state.targetX = -maxX2 + (state.targetX + maxX2) * resistance2;
-                    if (state.targetY > maxY2) state.targetY = maxY2 + (state.targetY - maxY2) * resistance2;
-                    if (state.targetY < -maxY2) state.targetY = -maxY2 + (state.targetY + maxY2) * resistance2;
-                } catch (e) {}
-            apply();
-            state.animId = requestAnimationFrame(loop);
-        }
-        state.animId = requestAnimationFrame(loop);
+    // If ZoomPan module is available, instantiate and use it for overlay
+    if (window.ZoomPan) {
+        try {
+            overlay._zoom = new ZoomPan(img, { min: 1, max: 4, lerp: 0.22, friction: 0.87, resistance: 0.18, resistance2: 0.12, velocityMultiplier: 12 });
+        } catch (e) { console.warn('ZoomPan init failed', e); }
     }
 
-    function stopLoop() { if (state.animId) { cancelAnimationFrame(state.animId); state.animId = null; } }
-
-    const onDbl = (e) => {
-        const rect = img.getBoundingClientRect();
-        const cx = e.clientX; const cy = e.clientY;
-        const originX = ((cx - rect.left) / rect.width) * 100;
-        const originY = ((cy - rect.top) / rect.height) * 100;
-        img.style.transformOrigin = `${originX}% ${originY}%`;
-        if (state.targetScale <= 1.01) {
-            state.targetScale = 2; state.targetX = 0; state.targetY = 0;
-        } else {
-            state.targetScale = 1; state.targetX = 0; state.targetY = 0; img.style.transformOrigin = '';
-        }
-        state.scale = state.targetScale;
-        startLoop();
-    };
-
-    const onPointerDown = (e) => { img.setPointerCapture?.(e.pointerId); state.dragging = true; state.startX = e.clientX; state.startY = e.clientY; state.prevMoveX = e.clientX; state.prevMoveY = e.clientY; state.lastMoveTime = performance.now(); state.vx = 0; state.vy = 0; stopLoop(); };
-    const onPointerMove = (e) => { if (!state.dragging || state.targetScale <= 1) return; const dx = e.clientX - state.startX; const dy = e.clientY - state.startY; state.targetX = state.lastX + dx; state.targetY = state.lastY + dy; const now = performance.now(); const dt = Math.max(1, now - state.lastMoveTime); state.vx = (e.clientX - state.prevMoveX)/dt*12; state.vy = (e.clientY - state.prevMoveY)/dt*12; state.prevMoveX = e.clientX; state.prevMoveY = e.clientY; state.lastMoveTime = now; startLoop(); };
-    const onPointerUp = () => {
-        state.dragging = false;
-        // do not hard clamp or zero velocities; keep soft resistance behavior
-        state.lastX = state.targetX; state.lastY = state.targetY;
-        startLoop();
-    };
-
-    const onTouchStart = (e) => {
-        if (e.touches && e.touches.length === 2) {
-            const a = e.touches[0], b = e.touches[1];
-            state.pinchDist = Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY);
-            state.pinchStart = state.targetScale;
-            state.pinchCenter = { x: (a.clientX + b.clientX) / 2, y: (a.clientY + b.clientY) / 2 };
-            stopLoop();
-        }
-    };
-    const onTouchMove = (e) => {
-        if (e.touches && e.touches.length === 2) {
-            const a = e.touches[0], b = e.touches[1];
-            const dist = Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY);
-            if (state.pinchDist > 0) {
-                const ratio = dist / state.pinchDist;
-                const newScale = clamp(state.pinchStart * ratio, state.min, state.max);
-                const cx = state.pinchCenter?.x ?? (a.clientX + b.clientX) / 2;
-                const cy = state.pinchCenter?.y ?? (a.clientY + b.clientY) / 2;
-                const localX = (cx - state.targetX) / state.targetScale;
-                const localY = (cy - state.targetY) / state.targetScale;
-                state.targetScale = newScale;
-                state.targetX = cx - localX * state.targetScale;
-                state.targetY = cy - localY * state.targetScale;
-                startLoop();
-            }
-        }
-    };
-    const onTouchEnd = () => { state.pinchDist = 0; state.pinchStart = state.targetScale; if (state.targetScale <= 1.01) { state.targetScale = 1; state.targetX = 0; state.targetY = 0; state.lastX = 0; state.lastY = 0; } startLoop(); };
-
-    img.addEventListener('dblclick', onDbl);
-    img.addEventListener('pointerdown', onPointerDown);
-    window.addEventListener('pointermove', onPointerMove);
-    window.addEventListener('pointerup', onPointerUp);
-    img.addEventListener('touchstart', onTouchStart, { passive: true });
-    img.addEventListener('touchmove', onTouchMove, { passive: true });
-    img.addEventListener('touchend', onTouchEnd);
-
     const cleanup = () => {
-        img.removeEventListener('dblclick', onDbl);
-        img.removeEventListener('pointerdown', onPointerDown);
-        window.removeEventListener('pointermove', onPointerMove);
-        window.removeEventListener('pointerup', onPointerUp);
-        img.removeEventListener('touchstart', onTouchStart);
-        img.removeEventListener('touchmove', onTouchMove);
-        img.removeEventListener('touchend', onTouchEnd);
-        stopLoop();
+        // if we used ZoomPan, destroy it
+        try { if (overlay && overlay._zoom) { overlay._zoom.destroy(); overlay._zoom = null; } } catch (e) {}
+        // remove fallback (non-ZoomPan) handlers if they exist
+        if (overlay && overlay._fsHandlers) {
+            const fh = overlay._fsHandlers;
+            if (fh.onDbl) img.removeEventListener('dblclick', fh.onDbl);
+            if (fh.onPointerDown) img.removeEventListener('pointerdown', fh.onPointerDown);
+            if (fh.onPointerMove) window.removeEventListener('pointermove', fh.onPointerMove);
+            if (fh.onPointerUp) window.removeEventListener('pointerup', fh.onPointerUp);
+            if (fh.onTouchStart) img.removeEventListener('touchstart', fh.onTouchStart);
+            if (fh.onTouchMove) img.removeEventListener('touchmove', fh.onTouchMove);
+            if (fh.onTouchEnd) img.removeEventListener('touchend', fh.onTouchEnd);
+            if (fh.stopLoop) try { fh.stopLoop(); } catch (e) {}
+        }
         // remove overlay-specific handlers
         try {
             if (overlay && overlay._fsHandlers) {
@@ -981,6 +882,15 @@ function closeModal() {
             window.removeEventListener('pointermove', h.onPointerMove);
             window.removeEventListener('pointerup', h.onPointerUp);
             modalEl._zoomHandlers = null;
+        }
+        // if a ZoomPan instance was used for the modal, destroy it
+        if (modalEl && modalEl._zoom) {
+            try { modalEl._zoom.destroy(); } catch (e) {}
+            modalEl._zoom = null;
+        }
+        if (modalEl && modalEl._zoomClick) {
+            try { const bigImg = document.getElementById('modalBigImg'); if (bigImg) bigImg.removeEventListener('click', modalEl._zoomClick); } catch (e) {}
+            modalEl._zoomClick = null;
         }
     } catch (e) { console.warn('Error cleaning zoom handlers', e); }
 
